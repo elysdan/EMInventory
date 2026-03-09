@@ -1,0 +1,46 @@
+# Inventario Tech - Implementation Plan
+
+This document outlines the approach for building the equipment inventory system in Laravel.
+
+## User Review Required
+## Proposed Changes
+
+- **UI Framework**: The UI will be built using **Laravel Breeze** with standard blade views and custom HTML/CSS (styled with TailwindCSS by default in Breeze, customized as needed).
+
+### Database Schema
+
+1. **Departments Table**
+   - `id`
+   - `name` (e.g. Tecnología, Recursos Humanos)
+
+2. **Employees Table**
+   - `id`
+   - `department_id` (Foreign Key referencing Departments)
+   - `name` (e.g. Elys Martinez)
+
+3. **Categories Table**
+   - `id`
+   - `name` (e.g. CPU, Monitores, Pantallas, Teclados)
+
+4. **Equipment Table**
+   - `id`
+   - `category_id` (Foreign Key referencing Categories)
+   - `employee_id` (Foreign Key referencing Employees, nullable - indicates the current person who has it)
+   - `brand` (e.g. LG, HP, Red Dragon, Dell)
+   - `model` (e.g. m98261xxx)
+   - `serial_number`
+   - `specs` (e.g. 25 pulgadas, 1TB, 8GB de ram)
+
+### Project Setup
+- The project will be created at `C:\Users\elysdan\.gemini\antigravity\scratch\inventario_tech`.
+- Will use PostgreSQL as the database with the provided credentials (`postgres` / `postgres`).
+
+## Verification Plan
+### Automated Tests
+- Unit tests to ensure equipments can be correctly assigned and unassigned to employees.
+- Form validation tests.
+
+### Manual Verification
+- Start the development server (`php artisan serve`).
+- Manually create categories, employees, and equipment in the database.
+- Assign multiple equipment of varying categories to a single employee and verify the "connection/relationship" works correctly.

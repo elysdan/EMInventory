@@ -1,0 +1,40 @@
+<x-app-layout>
+    <x-slot name="header">
+        <h2 class="font-semibold text-xl text-gray-800 dark:text-gray-100 leading-tight">
+            {{ isset($category) ? __('Edit Category') : __('Add Category') }}
+        </h2>
+    </x-slot>
+
+    <div class="py-12">
+        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+            <div
+                class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg transition-colors duration-200">
+                <div class="p-6 text-gray-900 dark:text-gray-100">
+                    <form
+                        action="{{ isset($category) ? route('categories.update', $category) : route('categories.store') }}"
+                        method="POST">
+                        @csrf
+                        @if (isset($category))
+                            @method('PUT')
+                        @endif
+
+                        <div>
+                            <x-input-label for="name" value="Name" />
+                            <x-text-input id="name" class="block mt-1 w-full" type="text" name="name"
+                                :value="old('name', $category->name ?? '')" required autofocus />
+                            <x-input-error :messages="$errors->get('name')" class="mt-2" />
+                        </div>
+
+                        <div class="flex items-center justify-end mt-6 gap-4">
+                            <a href="{{ route('categories.index') }}"
+                                class="text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200 transition-colors">Cancel</a>
+                            <x-primary-button>
+                                {{ isset($category) ? __('Actualizar Categoría') : __('Guardar Registro') }}
+                            </x-primary-button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</x-app-layout>

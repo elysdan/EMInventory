@@ -1,0 +1,33 @@
+# Inventory System Tasks
+
+- [x] Check system requirements (PHP, Composer, Postgres)
+- [x] Create Laravel project (`inventario_tech`)
+- [x] Configure [.env](file:///C:/Users/elysdan/.gemini/antigravity/scratch/inventario_tech/.env) with Postgres credentials
+- [x] Create Database Migrations & Models
+  - [x] [Department](file:///C:/Users/elysdan/.gemini/antigravity/scratch/inventario_tech/app/Models/Department.php#7-16) (id, name)
+  - [x] [Employee](file:///C:/Users/elysdan/.gemini/antigravity/scratch/inventario_tech/app/Models/Employee.php#7-21) (id, name, department_id)
+  - [x] [Category](file:///C:/Users/elysdan/.gemini/antigravity/scratch/inventario_tech/app/Models/Category.php#7-16) (id, name)
+  - [x] [Equipment](file:///C:/Users/elysdan/.gemini/antigravity/scratch/inventario_tech/app/Models/Equipment.php#7-28) (id, category_id, employee_id, brand, model, serial_number, specs)
+- [x] Implement filament or basic CRUD controllers/views for UI
+- [x] Create seeders for basic categories and test data
+- [x] Verify functionality
+
+## Phase 2: Roles, Users, and Dashboard
+- [x] Install and configure `spatie/laravel-permission`
+- [x] Create Database Seeders for default permissions and the Admin role
+- [x] Create missing permissions (e.g. create users, edit equipment, view categories)
+- [x] Build User CRUD views (admin only)
+- [x] Build Role CRUD views with dynamic permission checkboxes
+- [x] Implement middleware/policy protection on existing routes
+- [x] UI Adjustment: Moved action buttons out of Dashboard, renamed to "Registrar [Modulo]" and "Guardar Registro" in Index & Forms
+
+## Phase 3: Professional UI & DataTables
+- [x] Add DataTables with Tailwind styling to layout
+- [x] Initialize DataTables on Equipment index
+- [x] Initialize DataTables on Categories index
+- [x] Initialize DataTables on Employees index
+- [x] Initialize DataTables on Departments index
+- [x] Initialize DataTables on Users and Roles index
+- [x] Apply custom professional color palette (Azul Marino, Gris Claro, etc.)
+- [x] Implement Dark Mode toggle component in navigation
+- [x] Ensure all Views adapt to Light/Dark modes correctly

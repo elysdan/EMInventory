@@ -57,34 +57,7 @@
                             <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">
                                 {{ $department->employees->count() }} empleado(s) en este departamento
                             </p>
-                        </div>
-                        {{-- Server-side export buttons --}}
-                        <div class="flex items-center gap-2">
-                            <a href="{{ route('departments.export.csv', $department) }}"
-                                class="inline-flex items-center px-3 py-2 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 rounded-md hover:bg-emerald-500/20 transition-colors text-xs font-semibold">
-                                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                                </svg>
-                                CSV
-                            </a>
-                            <a href="{{ route('departments.export.xlsx', $department) }}"
-                                class="inline-flex items-center px-3 py-2 bg-brand-primary/10 text-brand-primary dark:text-brand-accent rounded-md hover:bg-brand-primary/20 transition-colors text-xs font-semibold">
-                                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                                </svg>
-                                XLSX
-                            </a>
-                            <a href="{{ route('departments.export.pdf', $department) }}"
-                                class="inline-flex items-center px-3 py-2 bg-red-500/10 text-red-500 rounded-md hover:bg-red-500/20 transition-colors text-xs font-semibold">
-                                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                                </svg>
-                                PDF
-                            </a>
-                        </div>
+                        </div>      
                     </div>
 
                     <div class="overflow-x-auto">

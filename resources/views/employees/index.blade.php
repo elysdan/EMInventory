@@ -32,6 +32,8 @@
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
                                         Name</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
+                                        C.I.</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
                                         Department</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
                                         Actions</th>
@@ -43,6 +45,8 @@
                                         <td class="px-6 py-4 whitespace-nowrap dark:text-gray-300">{{ $employee->id }}
                                         </td>
                                         <td class="px-6 py-4 whitespace-nowrap dark:text-gray-300">{{ $employee->name }}
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap dark:text-gray-300">{{ $employee->ci ?: '-' }}
                                         </td>
                                         <td class="px-6 py-4 whitespace-nowrap dark:text-gray-300">
                                             {{ $employee->department->name }}</td>

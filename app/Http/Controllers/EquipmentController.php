@@ -32,7 +32,8 @@ class EquipmentController extends Controller implements HasMiddleware
     {
         $categories = \App\Models\Category::all();
         $employees = \App\Models\Employee::with('department')->get();
-        return view('equipment.form', compact('categories', 'employees'));
+        $departments = \App\Models\Department::all();
+        return view('equipment.form', compact('categories', 'employees', 'departments'));
     }
 
     public function store(Request $request)
@@ -40,9 +41,16 @@ class EquipmentController extends Controller implements HasMiddleware
         $validated = $request->validate([
             'category_id' => 'required|exists:categories,id',
             'employee_id' => 'nullable|exists:employees,id',
+            'department_id' => 'nullable|exists:departments,id',
             'brand' => 'nullable|string|max:255',
             'model' => 'nullable|string|max:255',
             'serial_number' => 'nullable|string|max:255',
+            'bien_nacional' => 'nullable|string|max:255',
+            'status' => 'required|string|max:255',
+            'processor' => 'nullable|string|max:255',
+            'ram' => 'nullable|string|max:255',
+            'hard_drive' => 'nullable|string|max:255',
+            'mac_address' => 'nullable|string|max:255',
             'specs' => 'nullable|string',
         ]);
 
@@ -61,7 +69,8 @@ class EquipmentController extends Controller implements HasMiddleware
         $equipment = \App\Models\Equipment::findOrFail($id);
         $categories = \App\Models\Category::all();
         $employees = \App\Models\Employee::with('department')->get();
-        return view('equipment.form', compact('equipment', 'categories', 'employees'));
+        $departments = \App\Models\Department::all();
+        return view('equipment.form', compact('equipment', 'categories', 'employees', 'departments'));
     }
 
     public function update(Request $request, string $id)
@@ -70,9 +79,16 @@ class EquipmentController extends Controller implements HasMiddleware
         $validated = $request->validate([
             'category_id' => 'required|exists:categories,id',
             'employee_id' => 'nullable|exists:employees,id',
+            'department_id' => 'nullable|exists:departments,id',
             'brand' => 'nullable|string|max:255',
             'model' => 'nullable|string|max:255',
             'serial_number' => 'nullable|string|max:255',
+            'bien_nacional' => 'nullable|string|max:255',
+            'status' => 'required|string|max:255',
+            'processor' => 'nullable|string|max:255',
+            'ram' => 'nullable|string|max:255',
+            'hard_drive' => 'nullable|string|max:255',
+            'mac_address' => 'nullable|string|max:255',
             'specs' => 'nullable|string',
         ]);
 

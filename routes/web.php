@@ -32,9 +32,6 @@ Route::middleware('auth')->group(function () {
     Route::resource('departments', DepartmentController::class);
 
     // Department exports
-    Route::get('departments/{department}/export/csv', [DepartmentExportController::class, 'csv'])->name('departments.export.csv');
-    Route::get('departments/{department}/export/xlsx', [DepartmentExportController::class, 'xlsx'])->name('departments.export.xlsx');
-    Route::get('departments/{department}/export/pdf', [DepartmentExportController::class, 'pdf'])->name('departments.export.pdf');
     Route::resource('employees', EmployeeController::class);
     Route::resource('categories', CategoryController::class);
     Route::resource('categories.sub-categories', SubCategoryController::class)->except(['index', 'show']);

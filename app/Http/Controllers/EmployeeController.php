@@ -38,6 +38,7 @@ class EmployeeController extends Controller implements HasMiddleware
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
+            'ci' => 'nullable|string|max:50',
             'department_id' => 'required|exists:departments,id',
         ]);
         \App\Models\Employee::create($validated);
@@ -60,6 +61,7 @@ class EmployeeController extends Controller implements HasMiddleware
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
+            'ci' => 'nullable|string|max:50',
             'department_id' => 'required|exists:departments,id',
         ]);
         $employee = \App\Models\Employee::findOrFail($id);

@@ -27,6 +27,13 @@
                             </div>
 
                             <div>
+                                <x-input-label for="ci" value="C.I." />
+                                <x-text-input id="ci" class="block mt-1 w-full" type="text" name="ci"
+                                    :value="old('ci', $employee->ci ?? '')" placeholder="Ej. 12345678" />
+                                <x-input-error :messages="$errors->get('ci')" class="mt-2" />
+                            </div>
+
+                            <div>
                                 <x-input-label for="department_id" value="Department" />
                                 <select id="department_id" name="department_id"
                                     class="border-gray-300 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-300 focus:border-brand-primary dark:focus:border-brand-primary focus:ring-brand-primary dark:focus:ring-brand-primary rounded-md shadow-sm block mt-1 w-full"

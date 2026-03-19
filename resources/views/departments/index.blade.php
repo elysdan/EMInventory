@@ -30,6 +30,8 @@
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
                                         ID</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
+                                        Code</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
                                         Name</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
                                         Actions</th>
@@ -40,6 +42,8 @@
                                     <tr class="hover:bg-gray-50 dark:hover:bg-gray-700/50 transition-colors">
                                         <td class="px-6 py-4 whitespace-nowrap dark:text-gray-300">{{ $department->id }}
                                         </td>
+                                        <td class="px-6 py-4 whitespace-nowrap dark:text-gray-300">
+                                            {{ $department->code ?: '-' }}</td>
                                         <td class="px-6 py-4 whitespace-nowrap dark:text-gray-300">
                                             {{ $department->name }}</td>
                                         <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">

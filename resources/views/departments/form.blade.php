@@ -18,11 +18,20 @@
                             @method('PUT')
                         @endif
 
-                        <div>
-                            <x-input-label for="name" value="Name" />
-                            <x-text-input id="name" class="block mt-1 w-full" type="text" name="name"
-                                :value="old('name', $department->name ?? '')" required autofocus />
-                            <x-input-error :messages="$errors->get('name')" class="mt-2" />
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <x-input-label for="name" value="Name" />
+                                <x-text-input id="name" class="block mt-1 w-full" type="text" name="name"
+                                    :value="old('name', $department->name ?? '')" required autofocus />
+                                <x-input-error :messages="$errors->get('name')" class="mt-2" />
+                            </div>
+
+                            <div>
+                                <x-input-label for="code" value="Code" />
+                                <x-text-input id="code" class="block mt-1 w-full" type="text" name="code"
+                                    :value="old('code', $department->code ?? '')" />
+                                <x-input-error :messages="$errors->get('code')" class="mt-2" />
+                            </div>
                         </div>
 
                         <div class="flex items-center justify-end mt-6 gap-4">

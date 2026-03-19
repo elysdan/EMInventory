@@ -36,6 +36,7 @@ class DepartmentController extends Controller implements HasMiddleware
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
+            'code' => 'nullable|string|max:255',
         ]);
         \App\Models\Department::create($validated);
         return redirect()->route('departments.index')->with('success', 'Department created successfully.');
@@ -88,6 +89,7 @@ class DepartmentController extends Controller implements HasMiddleware
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
+            'code' => 'nullable|string|max:255',
         ]);
         $department = \App\Models\Department::findOrFail($id);
         $department->update($validated);

@@ -34,14 +34,14 @@
                 class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg transition-colors duration-200">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
-                        <h3 class="text-lg font-medium">Categorías de Equipos</h3>
+                        <h3 class="text-lg font-medium">{{ __('All Categories') }}</h3>
                         <a href="{{ route('categories.create') }}"
                             class="inline-flex items-center px-4 py-2 bg-brand-primary text-white rounded-md hover:bg-brand-accent transition-colors text-sm font-semibold shadow-sm">
                             <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M12 4v16m8-8H4" />
                             </svg>
-                            Registrar Categoría
+                            {{ __('Registrar Categoría') }}
                         </a>
                     </div>
 
@@ -122,14 +122,14 @@
                                             <a href="{{ route('categories.show', $category) }}"
                                                 class="inline-flex items-center px-3 py-1.5 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 rounded-md hover:bg-emerald-500/20 transition-colors mr-2 text-xs font-semibold">Detalles</a>
                                             <a href="{{ route('categories.edit', $category) }}"
-                                                class="inline-flex items-center px-3 py-1.5 bg-brand-accent/10 text-brand-accent rounded-md hover:bg-brand-accent/20 transition-colors mr-2 text-xs font-semibold">Edit</a>
+                                                class="inline-flex items-center px-3 py-1.5 bg-brand-accent/10 text-brand-accent rounded-md hover:bg-brand-accent/20 transition-colors mr-2 text-xs font-semibold">{{ __('Edit') }}</a>
                                             <form action="{{ route('categories.destroy', $category) }}" method="POST"
                                                 class="inline">
                                                 @csrf
                                                 @method('DELETE')
                                                 <button type="submit"
                                                     class="inline-flex items-center px-3 py-1.5 bg-red-500/10 text-red-500 rounded-md hover:bg-red-500/20 transition-colors text-xs font-semibold"
-                                                    onclick="return confirm('¿Estás seguro?')">Delete</button>
+                                                    onclick="return confirm('{{ __('Are you sure?') }}')">{{ __('Delete') }}</button>
                                             </form>
                                         </td>
                                     </tr>

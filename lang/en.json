@@ -1,0 +1,53 @@
+{
+    "Dashboard": "Dashboard",
+    "Equipment": "Equipment",
+    "Categories": "Categories",
+    "Departments": "Departments",
+    "Employees": "Employees",
+    "Profile": "Profile",
+    "Log Out": "Log Out",
+    "Select Language": "Select Language",
+    
+    "All Equipment": "All Equipment",
+    "Registrar Equipo": "Register Equipment",
+    "Category": "Category",
+    "Brand / Model / S/N": "Brand / Model / S/N",
+    "B/N": "B/N",
+    "Specs (CPU/RAM/HDD)": "Specs (CPU/RAM/HDD)",
+    "Status": "Status",
+    "Assigned To": "Assigned To",
+    "Actions": "Actions",
+    "Unassigned": "Unassigned",
+    
+    "All Employees": "All Employees",
+    "Registrar Empleado": "Register Employee",
+    "ID": "ID",
+    "Name": "Name",
+    "C.I.": "ID Card",
+    "Department": "Department",
+    
+    "All Departments": "All Departments",
+    "Registrar Departamento": "Register Department",
+    "Code": "Code",
+    
+    "All Categories": "All Categories",
+    "Registrar Categoría": "Register Category",
+    "Description": "Description",
+    
+    "Edit": "Edit",
+    "Delete": "Delete",
+    "Are you sure?": "Are you sure?",
+    "Cancel": "Cancel",
+    
+    "Edit Employee": "Edit Employee",
+    "Add Employee": "Add Employee",
+    "Actualizar Empleado": "Update Employee",
+    "Guardar Registro": "Save Record",
+    "Select Department": "Select Department",
+    
+    "Add Equipment": "Add Equipment",
+    "Edit Equipment": "Edit Equipment",
+    "Guardar": "Save",
+    "Actualizar Equipo": "Update Equipment",
+    "DataTables_es": ""
+}

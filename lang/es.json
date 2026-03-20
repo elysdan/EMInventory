@@ -1,0 +1,53 @@
+{
+    "Dashboard": "Panel de Control",
+    "Equipment": "Equipamiento",
+    "Categories": "Categorías",
+    "Departments": "Departamentos",
+    "Employees": "Empleados",
+    "Profile": "Perfil",
+    "Log Out": "Cerrar Sesión",
+    "Select Language": "Seleccionar Idioma",
+    
+    "All Equipment": "Todos los Equipos",
+    "Registrar Equipo": "Registrar Equipo",
+    "Category": "Categoría",
+    "Brand / Model / S/N": "Marca / Modelo / S/N",
+    "B/N": "B/N",
+    "Specs (CPU/RAM/HDD)": "Especificaciones (Procesador/RAM/HDD)",
+    "Status": "Estado",
+    "Assigned To": "Asignado A",
+    "Actions": "Acciones",
+    "Unassigned": "Sin Asignar",
+    
+    "All Employees": "Todos los Empleados",
+    "Registrar Empleado": "Registrar Empleado",
+    "ID": "ID",
+    "Name": "Nombre",
+    "C.I.": "C.I.",
+    "Department": "Departamento",
+    
+    "All Departments": "Todos los Departamentos",
+    "Registrar Departamento": "Registrar Departamento",
+    "Code": "Código",
+    
+    "All Categories": "Todas las Categorías",
+    "Registrar Categoría": "Registrar Categoría",
+    "Description": "Descripción",
+    
+    "Edit": "Editar",
+    "Delete": "Eliminar",
+    "Are you sure?": "¿Estás seguro?",
+    "Cancel": "Cancelar",
+    
+    "Edit Employee": "Editar Empleado",
+    "Add Employee": "Registrar Empleado",
+    "Actualizar Empleado": "Actualizar Empleado",
+    "Guardar Registro": "Guardar Registro",
+    "Select Department": "Seleccionar Departamento",
+    
+    "Add Equipment": "Añadir Equipo",
+    "Edit Equipment": "Editar Equipo",
+    "Guardar": "Guardar",
+    "Actualizar Equipo": "Actualizar Equipo",
+    "DataTables_es": "https://cdn.datatables.net/plug-ins/1.13.7/i18n/es-ES.json"
+}

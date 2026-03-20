@@ -11,14 +11,14 @@
                 class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg transition-colors duration-200">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
-                        <h3 class="text-lg font-medium">All Employees</h3>
+                        <h3 class="text-lg font-medium">{{ __('All Employees') }}</h3>
                         <a href="{{ route('employees.create') }}"
                             class="inline-flex items-center px-4 py-2 bg-brand-primary text-white rounded-md hover:bg-brand-accent transition-colors text-sm font-semibold shadow-sm">
                             <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M12 4v16m8-8H4" />
                             </svg>
-                            Registrar Empleado
+                            {{ __('Registrar Empleado') }}
                         </a>
                     </div>
 
@@ -28,15 +28,15 @@
                             <thead class="bg-brand-gray dark:bg-gray-700 text-brand-dark dark:text-gray-300">
                                 <tr>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        ID</th>
+                                        {{ __('ID') }}</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Name</th>
+                                        {{ __('Name') }}</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        C.I.</th>
+                                        {{ __('C.I.') }}</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Department</th>
+                                        {{ __('Department') }}</th>
                                     <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Actions</th>
+                                        {{ __('Actions') }}</th>
                                 </tr>
                             </thead>
                             <tbody class="bg-white dark:bg-gray-800 divide-y divide-gray-200 dark:divide-gray-700">
@@ -52,14 +52,14 @@
                                             {{ $employee->department->name }}</td>
                                         <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
                                             <a href="{{ route('employees.edit', $employee) }}"
-                                                class="inline-flex items-center px-3 py-1.5 bg-brand-accent/10 text-brand-accent rounded-md hover:bg-brand-accent/20 transition-colors mr-2 text-xs font-semibold">Edit</a>
+                                                class="inline-flex items-center px-3 py-1.5 bg-brand-accent/10 text-brand-accent rounded-md hover:bg-brand-accent/20 transition-colors mr-2 text-xs font-semibold">{{ __('Edit') }}</a>
                                             <form action="{{ route('employees.destroy', $employee) }}" method="POST"
                                                 class="inline">
                                                 @csrf
                                                 @method('DELETE')
                                                 <button type="submit"
                                                     class="inline-flex items-center px-3 py-1.5 bg-red-500/10 text-red-500 rounded-md hover:bg-red-500/20 transition-colors text-xs font-semibold"
-                                                    onclick="return confirm('Are you sure?')">Delete</button>
+                                                    onclick="return confirm('{{ __('Are you sure?') }}')">{{ __('Delete') }}</button>
                                             </form>
                                         </td>
                                     </tr>

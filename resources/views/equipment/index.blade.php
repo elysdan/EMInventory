@@ -11,14 +11,14 @@
                 class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg transition-colors duration-200">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
-                        <h3 class="text-lg font-medium">All Equipment</h3>
+                        <h3 class="text-lg font-medium">{{ __('All Equipment') }}</h3>
                         <a href="{{ route('equipment.create') }}"
                             class="inline-flex items-center px-4 py-2 bg-brand-primary text-white rounded-md hover:bg-brand-accent transition-colors text-sm font-semibold shadow-sm">
                             <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M12 4v16m8-8H4" />
                             </svg>
-                            Registrar Equipo
+                            {{ __('Registrar Equipo') }}
                         </a>
                     </div>
 
@@ -28,19 +28,19 @@
                             <thead class="bg-brand-gray dark:bg-gray-700 text-brand-dark dark:text-gray-300">
                                 <tr>
                                     <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Category</th>
+                                        {{ __('Category') }}</th>
                                     <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Brand / Model / S/N</th>
+                                        {{ __('Brand / Model / S/N') }}</th>
                                     <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        B/N</th>
+                                        {{ __('B/N') }}</th>
                                     <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Specs (CPU/RAM/HDD)</th>
+                                        {{ __('Specs (CPU/RAM/HDD)') }}</th>
                                     <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Status</th>
+                                        {{ __('Status') }}</th>
                                     <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">
-                                        Assigned To</th>
+                                        {{ __('Assigned To') }}</th>
                                     <th class="px-3 py-3 text-right text-xs font-medium uppercase tracking-wider">
-                                        Actions</th>
+                                        {{ __('Actions') }}</th>
                                 </tr>
                             </thead>
                             <tbody class="bg-white dark:bg-gray-800 divide-y divide-gray-200 dark:divide-gray-700">
@@ -78,7 +78,7 @@
                                                 <span
                                                     class="text-xs text-gray-500 dark:text-gray-400">{{ $item->employee->department->name }}</span>
                                             @else
-                                                <span class="text-gray-400 italic">Unassigned</span>
+                                                <span class="text-gray-400 italic">{{ __('Unassigned') }}</span>
                                             @endif
                                         </td>
                                         <td class="px-3 py-3 text-sm font-medium text-right whitespace-nowrap">

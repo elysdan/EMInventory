@@ -74,9 +74,11 @@
             $('.data-table').DataTable({
                 responsive: true,
                 pageLength: 10,
+                @if(app()->getLocale() == 'es')
                 language: {
                     url: 'https://cdn.datatables.net/plug-ins/1.13.7/i18n/es-ES.json'
                 },
+                @endif
                 dom: '<"flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-4"<"flex items-center gap-4"lB><"mb-2 sm:mb-0"f>>rt<"flex flex-col sm:flex-row justify-between items-center mt-4"ip>',
                 buttons: [
                     {

@@ -23,6 +23,21 @@ jobs:
 
     name: PHP ${{ matrix.php }}
 
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_DB: testing
+          POSTGRES_USER: admin
+          POSTGRES_PASSWORD: admin
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
@@ -31,7 +46,7 @@ jobs:
         uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
-          extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo, sqlite, pdo_sqlite
+          extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo, pgsql, pdo_pgsql
           coverage: none
 
       - name: Install Composer dependencies
@@ -42,6 +57,12 @@ jobs:
 
       - name: Generate app key
         run: php artisan key:generate
+
+      - name: Configure testing database
+        run: |
+          sed -i 's/value="sqlite"/value="pgsql"/' phpunit.xml
+          sed -i 's/value=":memory:"/value="testing"/' phpunit.xml
+          sed -i '/<env name="DB_DATABASE" value="testing"\/>/a \        <env name="DB_USERNAME" value="admin"\/>\n        <env name="DB_PASSWORD" value="admin"\/>' phpunit.xml
 
       - name: Execute tests
         run: php artisan test
